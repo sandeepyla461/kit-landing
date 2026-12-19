@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Company — Krest Industrial Technologies (KIT)</title>
+<meta name="description" content="Krest Industrial Technologies Co., Ltd. (KIT) is a Thailand-based industrial technology company delivering advanced inspection, pipeline solutions and engineering support for critical industrial assets.">
+<meta name="theme-color" content="#031C3B">
+<link rel="canonical" href="https://krestindustrial.com/company">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Krest Industrial Technologies">
+<meta property="og:title" content="Company — Krest Industrial Technologies (KIT)">
+<meta property="og:description" content="Krest Industrial Technologies Co., Ltd. (KIT) is a Thailand-based industrial technology company delivering advanced inspection, pipeline solutions and engineering support for critical industrial assets.">
+<meta property="og:url" content="https://krestindustrial.com/company">
+<meta property="og:image" content="https://krestindustrial.com/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#031C3B; --slate:#172E4B; --blue:#264F7D; --gold:#BF8F21;
+  --char:#101518; --cool:#858E95; --lgrey:#D1D2D6; --paper:#F1F2F3;
+  --line:rgba(255,255,255,.14); --line-soft:rgba(255,255,255,.07);
+  --text:#fff; --text-2:rgba(255,255,255,.74); --text-3:rgba(255,255,255,.55);
+  --m:clamp(20px,6.6vw,96px); --g:24px;
+  --sans:'IBM Plex Sans',Arial,sans-serif; --mono:'IBM Plex Mono',Consolas,monospace;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;background:var(--navy);scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--text);background:var(--navy);line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+:focus-visible{outline:2px solid #5d8ac0;outline-offset:3px}
+.label{font-family:var(--mono);font-weight:500;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--text-3)}
+
+/* header / nav */
+header.site{display:flex;align-items:center;justify-content:space-between;gap:24px;padding:clamp(20px,3vw,36px) var(--m) 0;position:relative;z-index:5}
+.lockup{display:block;width:clamp(150px,14vw,196px)}
+.lockup img{display:block;width:100%;height:auto}
+nav.main{display:flex;align-items:center;gap:clamp(18px,2.4vw,36px)}
+nav.main a{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-2);padding-bottom:3px;border-bottom:1px solid transparent;transition:color .2s,border-color .2s}
+nav.main a:hover,nav.main a[aria-current]{color:#fff;border-color:#fff}
+nav.main a.mail{color:var(--text-3)}
+.menu-btn{display:none;background:none;border:1px solid var(--line);color:#fff;font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;padding:10px 14px;cursor:pointer}
+
+/* page hero */
+.page-hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(48px,8vh,96px) var(--m) clamp(40px,6vh,72px)}
+.page-hero::before{content:'';position:absolute;inset:0;z-index:-2;
+  background-image:linear-gradient(var(--line-soft) 1px,transparent 1px),linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);
+  background-size:48px 48px;background-position:-1px -1px;
+  -webkit-mask-image:linear-gradient(100deg,rgba(0,0,0,.25) 0%,#000 60%);mask-image:linear-gradient(100deg,rgba(0,0,0,.25) 0%,#000 60%)}
+.cut{position:absolute;z-index:-1;inset:0;background:var(--slate);opacity:.9;--x:62%;--c:min(360px,36vh);
+  clip-path:polygon(var(--x) 0,100% 0,100% 100%,calc(var(--x) - var(--c)) 100%,var(--x) calc(100% - var(--c)))}
+.cut::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(38,79,125,.18))}
+.hero-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--g);align-items:end}
+.hero-copy{grid-column:1/8}
+.eyebrow{display:flex;align-items:center;gap:16px;margin-bottom:24px}
+.eyebrow::before{content:'';width:40px;height:1px;background:rgba(255,255,255,.5)}
+h1{font-weight:200;font-size:clamp(44px,6.4vw,92px);line-height:.98;letter-spacing:-.04em;margin-left:-.04em}
+h1 .gold{color:var(--gold);font-weight:300}
+.sub{margin-top:22px;font-family:var(--mono);font-weight:400;font-size:clamp(12px,1.05vw,14px);letter-spacing:.3em;text-transform:uppercase;color:var(--lgrey)}
+.lede{margin-top:26px;max-width:36em;font-size:clamp(17px,1.3vw,20px);line-height:1.6;color:var(--text-2)}
+.hero-side{grid-column:9/13;align-self:end}
+.hero-side img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.hero-side .cap{margin-top:12px}
+.actions{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
+.btn{display:inline-flex;align-items:center;gap:14px;height:52px;padding:0 24px;border:1px solid rgba(255,255,255,.55);font-weight:500;font-size:15px;letter-spacing:.02em;transition:background .2s,color .2s,border-color .2s}
+.btn svg{transition:transform .2s}
+.btn:hover{background:#fff;color:var(--navy);border-color:#fff}
+.btn:hover svg{transform:translateX(4px)}
+.btn.gold{border-color:var(--gold);color:var(--gold)}
+.btn.gold:hover{background:var(--gold);color:var(--navy)}
+
+/* sections */
+.sec{padding:clamp(48px,6vw,88px) var(--m)}
+.sec.alt{background:var(--slate)}
+.sec.char{background:var(--char)}
+.sec-head{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:18px 0 0;border-top:1px solid var(--line);position:relative;margin-bottom:clamp(28px,4vw,48px)}
+.sec-head::before{content:'';position:absolute;left:0;top:-1px;width:80px;height:1px;background:#fff}
+.sec-head h2{font-weight:300;font-size:clamp(28px,3.2vw,44px);line-height:1.1;letter-spacing:-.025em;max-width:16em}
+.sec-head .label{text-align:right}
+.grid12{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--g);row-gap:32px}
+.col-5{grid-column:span 5}.col-6{grid-column:span 6}.col-7{grid-column:span 7}.col-4{grid-column:span 4}.col-8{grid-column:span 8}.col-12{grid-column:1/-1}
+.prose{max-width:34em;color:var(--text-2);font-size:clamp(16px,1.2vw,18px)}
+.prose p+p{margin-top:16px}
+.prose strong{color:#fff;font-weight:500}
+.pull{font-weight:300;font-size:clamp(22px,2.2vw,30px);line-height:1.3;letter-spacing:-.02em;max-width:18em}
+.pull .gold{color:var(--gold)}
+figure img{width:100%;height:auto;object-fit:cover}
+figcaption{margin-top:10px}
+
+/* numbered list / cards */
+.list{list-style:none;border-top:1px solid var(--line)}
+.list li{display:grid;grid-template-columns:64px 1fr;gap:18px;padding:22px 0;border-bottom:1px solid var(--line)}
+.list .num{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--text-3);padding-top:4px}
+.list h3{font-weight:400;font-size:clamp(17px,1.4vw,20px);letter-spacing:-.005em}
+.list p{margin-top:6px;color:var(--text-2);font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));border-top:1px solid var(--line-soft)}
+.card{padding:26px 24px 30px;border-left:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft);display:flex;flex-direction:column;gap:14px;transition:background .25s}
+.card:hover{background:rgba(255,255,255,.03)}
+.card .num{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--text-3)}
+.card h3{font-weight:400;font-size:clamp(16px,1.3vw,19px);line-height:1.3}
+.card p{color:var(--text-2);font-size:14.5px}
+.card .tags{font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--text-3);line-height:1.8}
+.card a.more{margin-top:auto;font-family:var(--mono);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#fff;display:inline-flex;gap:10px;align-items:center}
+.card a.more:hover{color:var(--gold)}
+
+/* spec sheet (ILI tools) */
+.tool{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--g);row-gap:28px;padding:clamp(32px,4vw,56px) 0;border-top:1px solid var(--line)}
+.tool:first-of-type{border-top:0}
+.tool-head{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:baseline;gap:12px 24px}
+.tool-head h3{font-weight:300;font-size:clamp(24px,2.6vw,36px);letter-spacing:-.02em}
+.series{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(191,143,33,.5);padding:5px 10px}
+.tool-copy{grid-column:1/6}
+.tool-copy p{color:var(--text-2);font-size:15.5px}
+.tool-copy p+p{margin-top:12px}
+.tool-copy ul{margin-top:18px;list-style:none;display:flex;flex-direction:column;gap:6px}
+.tool-copy ul li{font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3);padding-left:16px;position:relative}
+.tool-copy ul li::before{content:'';position:absolute;left:0;top:.55em;width:6px;height:6px;background:#5d8ac0}
+.specs{grid-column:6/11;list-style:none;border-top:1px solid var(--line)}
+.specs li{display:grid;grid-template-columns:1fr auto;gap:16px;padding:11px 0;border-bottom:1px solid var(--line-soft);font-size:14.5px}
+.specs .k{color:var(--text-3)}
+.specs .v{font-family:var(--mono);font-size:13px;color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+.tool-img{grid-column:11/13;display:flex;align-items:flex-start;justify-content:center}
+.tool-img img{width:auto;max-height:420px;background:#fff;padding:6px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2px}
+.step{position:relative;aspect-ratio:1/1;overflow:hidden;background:var(--slate)}
+.step img{width:100%;height:100%;object-fit:cover;opacity:.85;transition:opacity .3s,transform .5s}
+.step:hover img{opacity:1;transform:scale(1.03)}
+.step .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,28,59,.0) 40%,rgba(3,28,59,.9));display:flex;flex-direction:column;justify-content:flex-end;padding:18px}
+.step .num{font-family:var(--mono);font-size:12px;letter-spacing:.1em;color:var(--lgrey)}
+.step h3{font-weight:400;font-size:16px;margin-top:4px}
+.check{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px 32px}
+.check li{display:grid;grid-template-columns:18px 1fr;gap:12px;color:var(--text-2);font-size:15.5px}
+.check li::before{content:'';width:10px;height:10px;border:1px solid #5d8ac0;margin-top:7px}
+.partner{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.partner img{height:44px;width:auto;background:#fff;padding:6px 10px}
+
+/* contact / footer (as on home) */
+.contact{padding:0 var(--m);background:var(--char)}
+.contact-in{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--g);padding:clamp(48px,6vw,88px) 0}
+.contact-intro{grid-column:1/6}
+.contact h2{font-weight:300;font-size:clamp(30px,3.2vw,46px);line-height:1.1;letter-spacing:-.025em}
+.contact h2 + p{margin-top:16px;color:var(--text-2);max-width:26em}
+.contact-list{grid-column:7/13;list-style:none;border-top:1px solid var(--line)}
+.contact-list li{border-bottom:1px solid var(--line)}
+.contact-list a{display:grid;grid-template-columns:28px 110px 1fr auto;align-items:center;gap:18px;padding:22px 0;font-size:17px;font-weight:400}
+.contact-list .val{color:var(--text-2);line-height:1.45}
+.contact-list a:hover .val{color:#fff}
+.contact-list svg.ic{width:24px;height:24px;color:#fff}
+.contact-list .arr{color:var(--text-3);transition:transform .2s,color .2s}
+.contact-list a:hover .arr{transform:translate(3px,-3px);color:#fff}
+footer{background:var(--char);padding:0 var(--m)}
+.foot{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding:22px 0 calc(22px + env(safe-area-inset-bottom))}
+.foot .label{font-size:11px}
+.foot nav{display:flex;gap:22px}
+
+@media (max-width:1100px){.col-5,.col-6,.col-7,.col-4,.col-8{grid-column:1/-1}.hero-copy{grid-column:1/9}.hero-side{grid-column:9/13}
+  .tool-copy{grid-column:1/-1}.specs{grid-column:1/10}.tool-img{grid-column:10/13}}
+@media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-copy,.hero-side{grid-column:1}.hero-side{margin-top:36px}
+  .cut{--x:100%;--c:100vw;clip-path:polygon(100% 45%,100% 100%,0 100%,0 calc(45% + 100vw))}
+  .contact-intro,.contact-list{grid-column:1/-1}.contact-list{margin-top:36px}
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .specs{grid-column:1/-1}.tool-img{grid-column:1/-1;justify-content:flex-start}.tool-img img{max-height:300px}
+  nav.main{display:none;position:absolute;top:100%;left:0;right:0;background:var(--navy);flex-direction:column;align-items:flex-start;padding:16px var(--m) 24px;border-bottom:1px solid var(--line);gap:18px}
+  nav.main.open{display:flex}.menu-btn{display:block}}
+@media (max-width:640px){.sec-head{flex-direction:column;align-items:flex-start;gap:8px}.sec-head .label{text-align:left}.contact-list a{grid-template-columns:24px 1fr auto;font-size:16px}
+  .contact-list .label{grid-column:2;grid-row:1}.contact-list .val{grid-column:2;grid-row:2}.contact-list svg.ic{grid-row:1/3}.contact-list .arr{grid-row:1/3;grid-column:3}
+  .contact-list a{row-gap:4px}.sub{letter-spacing:.2em}.list li{grid-template-columns:44px 1fr}}
+</style>
+</head>
+<body>
+<header class="site">
+  <a class="lockup" href="/" aria-label="Krest Industrial Technologies Co., Ltd. — home">
+    <img src="/assets/KIT_lockup_dark.svg" width="510" height="321" alt="KIT — Krest Industrial Technologies">
+  </a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mainnav" onclick="var n=document.getElementById('mainnav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o)">Menu</button>
+  <nav class="main" id="mainnav" aria-label="Main">
+    <a href="/">Home</a>
+    <a href="/company" aria-current="page">Company</a>
+    <a href="/ili-services">ILI Services</a>
+    <a class="mail" href="mailto:info@krestindustrial.com">info@krestindustrial.com</a>
+  </nav>
+</header>
+<section class="page-hero">
+  <div class="cut" aria-hidden="true"></div>
+  <div class="hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow label">Company profile · 2026</p>
+      <h1>Engineered <span class="gold">certainty.</span></h1>
+      <p class="sub">Advanced technology · Actionable intelligence</p>
+      <p class="lede">Krest Industrial Technologies Co., Ltd. (KIT) is a Thailand-based industrial technology company delivering advanced inspection, pipeline solutions and engineering support for critical industrial assets.</p>
+      <div class="actions"><a class="btn" href="#capabilities">Our capabilities <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a><a class="btn gold" href="/ili-services">ILI services <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <figure class="hero-side"><img src="assets/profile/photo-2.jpg" alt="KIT technicians preparing an in-line inspection tool at a pipeline launcher"><figcaption class="label cap">Ban Chang · Rayong · Thailand</figcaption></figure>
+  </div>
+</section>
+
+<section class="sec" id="who">
+  <div class="sec-head"><h2>Who we are</h2><span class="label">From inspection data to integrity decisions</span></div>
+  <div class="grid12">
+    <div class="col-6 prose">
+      <p>We combine <strong>specialist expertise, advanced inspection technologies and strategic technology partnerships</strong> to help asset owners understand asset condition, manage risk and make better-informed maintenance decisions.</p>
+      <p>Our work spans pipelines, pressure equipment, storage tanks, structures and difficult-access assets — onshore, offshore and subsea — delivered by certified personnel with the engineering support to turn inspection results into action.</p>
+    </div>
+    <div class="col-6">
+      <p class="label" style="margin-bottom:14px">Core capabilities</p>
+      <ul class="list">
+        <li><span class="num">01</span><div><h3>Pipeline Integrity &amp; ILI</h3><p>Intelligent Pigging · Cleaning &amp; Gauging · Pipeline Assessment</p></div></li><li><span class="num">02</span><div><h3>Advanced NDT</h3><p>PAUT · TOFD · LRUT · CUPS · PEC · ECT/ECA · Tube Inspection · Specialized UT</p></div></li><li><span class="num">03</span><div><h3>Asset Integrity Management</h3><p>API Services · Inspection Planning · RBI Support · Condition Assessment</p></div></li><li><span class="num">04</span><div><h3>UAV &amp; Robotics</h3><p>Aerial Inspection · RVI · Thermal · LiDAR · Robotic Inspection</p></div></li><li><span class="num">05</span><div><h3>Engineering Support</h3><p>Technical Consultancy · Project Support · Customized Solutions</p></div></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="purpose">
+  <div class="sec-head"><h2>Our purpose</h2><span class="label">Vision · Mission · Principles</span></div>
+  <div class="grid12">
+    <div class="col-6">
+      <p class="label" style="margin-bottom:12px">Vision</p>
+      <p class="pull">To become a trusted industrial technology partner in Thailand and the region, advancing how critical assets are inspected, understood and managed.</p>
+      <p class="label" style="margin:36px 0 12px">Mission</p>
+      <p class="prose">To integrate specialist expertise, advanced inspection technologies and intelligent solutions to deliver reliable asset information, reduce operational risk and support better engineering decisions.</p>
+    </div>
+    <div class="col-6">
+      <p class="label" style="margin-bottom:14px">Principles</p>
+      <ul class="list">
+        <li><span class="num">01</span><div><h3>Safety</h3><p>Protecting people, assets and operations.</p></div></li><li><span class="num">02</span><div><h3>Technical excellence</h3><p>Applying the right expertise and technology.</p></div></li><li><span class="num">03</span><div><h3>Integrity</h3><p>Operating with transparency and accountability.</p></div></li><li><span class="num">04</span><div><h3>Innovation</h3><p>Advancing inspection through technology and automation.</p></div></li><li><span class="num">05</span><div><h3>Partnership</h3><p>Building long-term relationships through dependable delivery.</p></div></li>
+      </ul>
+      <p class="pull" style="margin-top:28px;font-size:clamp(18px,1.6vw,22px)">Precision in inspection. <span class="gold">Confidence in decisions.</span></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="capabilities">
+  <div class="sec-head"><h2>Our capabilities</h2><span class="label">05 service lines</span></div>
+<div class="grid12" style="padding:clamp(28px,3.5vw,48px) 0;border-top:1px solid var(--line-soft)"><figure class="col-5"><img src="assets/profile/photo-2.jpg" alt="Pipeline cleaning, gauging and in-line inspection crews at work" loading="lazy"></figure><div class="col-7">
+        <p class="label" style="margin-bottom:8px">01</p>
+        <h3 style="font-weight:300;font-size:clamp(24px,2.6vw,36px);letter-spacing:-.02em;margin-bottom:18px">Pipeline Integrity &amp; ILI</h3>
+        <ul class="list" style="border-top:1px solid var(--line-soft)">
+          <li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Pipeline preparation</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">Cleaning Pigging · Progressive Cleaning · Gauging · Geometry Verification · Pipeline Readiness</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Intelligent pigging / ILI</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">MFL · UT · Geometry / Caliper · IMU / Mapping · Combination Inspection Technologies</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Field execution &amp; support</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">Pig Launching &amp; Receiving · Tracking · Operational Support · Site Coordination · Inspection Run Support</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Integrity support</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">ILI Data Review · Anomaly Assessment · Verification Support · Repair Prioritization · Inspection Planning</p></div></li>
+        </ul>
+        <div style="margin-top:22px"><a class="btn gold" href="/ili-services">ILI services in detail <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a></div>
+      </div></div><div class="grid12" style="padding:clamp(28px,3.5vw,48px) 0;border-top:1px solid var(--line-soft)"><div class="col-7">
+        <p class="label" style="margin-bottom:8px">02</p>
+        <h3 style="font-weight:300;font-size:clamp(24px,2.6vw,36px);letter-spacing:-.02em;margin-bottom:18px">Advanced NDT Services</h3>
+        <ul class="list" style="border-top:1px solid var(--line-soft)">
+          <li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Advanced ultrasonics</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">PAUT · TOFD · Specialized UT · Corrosion Mapping · Bolt &amp; Pin Inspection</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Screening &amp; corrosion assessment</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">LRUT · CUPS · PEC · Corrosion Mapping · CUI Assessment · High-Temperature Screening</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Tube inspection</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">ECT · ECA · IRIS · RFET · NFT · NFA</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Conventional &amp; specialized NDT</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">UT / UTG · MT / FMPI · PT · RT · Visual Inspection</p></div></li>
+        </ul>
+        
+      </div><figure class="col-5"><img src="assets/profile/photo-3.jpg" alt="Phased-array and tube inspection in a process plant" loading="lazy"></figure></div><div class="grid12" style="padding:clamp(28px,3.5vw,48px) 0;border-top:1px solid var(--line-soft)"><figure class="col-5"><img src="assets/profile/photo-4.jpg" alt="Engineers reviewing inspection data on site" loading="lazy"></figure><div class="col-7">
+        <p class="label" style="margin-bottom:8px">03</p>
+        <h3 style="font-weight:300;font-size:clamp(24px,2.6vw,36px);letter-spacing:-.02em;margin-bottom:18px">Asset Integrity Management</h3>
+        <ul class="list" style="border-top:1px solid var(--line-soft)">
+          <li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">API inspection services</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">API 510 Pressure Vessels · API 570 Process Piping · API 653 Aboveground Storage Tanks</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Integrity engineering &amp; assessment</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">RBI · FFS · Remaining Life Assessment · Damage Mechanism Assessment · Inspection Strategy Optimization</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Inspection database &amp; data management</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">Asset Integrity Database · Inspection Data Management · Corrosion Trending · Anomaly Management · Inspection Planning</p></div></li>
+        </ul>
+        <div style="margin-top:22px"><p class="pull" style="margin-top:8px">Engineering insight <span class="gold">beyond inspection.</span></p></div>
+      </div></div><div class="grid12" style="padding:clamp(28px,3.5vw,48px) 0;border-top:1px solid var(--line-soft)"><div class="col-7">
+        <p class="label" style="margin-bottom:8px">04</p>
+        <h3 style="font-weight:300;font-size:clamp(24px,2.6vw,36px);letter-spacing:-.02em;margin-bottom:18px">UAV, Robotics &amp; Digital Inspection</h3>
+        <ul class="list" style="border-top:1px solid var(--line-soft)">
+          <li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">UAV &amp; aerial inspection</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">High-Resolution Imaging · Thermal Imaging · LiDAR / Photogrammetry · Difficult-Access Surveys — flare stacks, tanks, structures, pipelines, wind turbines</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Robotic &amp; autonomous solutions</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">Autonomous Inspection Rounds · Gas Leak Detection · Thermal Monitoring · Robotic NDT · UT / Corrosion Mapping Crawlers</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Underwater &amp; subsea solutions</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">ROV Inspection · Subsea Asset Surveys · Marine Structure Assessment · Underwater NDT — subsea pipelines, jetties, piles, offshore &amp; marine infrastructure</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">3D asset intelligence &amp; digital twin</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">3D Laser Scanning · Tank Geometry Assessment · Digital Twin Development · Integrity Data Integration · 3D Condition Visualization</p></div></li>
+        </ul>
+        <div style="margin-top:22px"><p class="label" style="margin-top:8px">Capture → Connect → Visualize → Monitor</p></div>
+      </div><figure class="col-5"><img src="assets/profile/photo-5.jpg" alt="Drone, quadruped robot and ROV inspection of industrial assets" loading="lazy"></figure></div><div class="grid12" style="padding:clamp(28px,3.5vw,48px) 0;border-top:1px solid var(--line-soft)"><figure class="col-5"><img src="assets/profile/photo-6.jpg" alt="Rope-access technicians inspecting offshore structures" loading="lazy"></figure><div class="col-7">
+        <p class="label" style="margin-bottom:8px">05</p>
+        <h3 style="font-weight:300;font-size:clamp(24px,2.6vw,36px);letter-spacing:-.02em;margin-bottom:18px">Rope Access &amp; Engineering Support</h3>
+        <ul class="list" style="border-top:1px solid var(--line-soft)">
+          <li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Rope access NDT &amp; maintenance</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">UT / UTG · PAUT · MT / PT · Visual &amp; Corrosion Inspection · Mechanical Maintenance · Painting &amp; Coating · Surface Preparation</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Offshore &amp; specialist inspection</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">Derrick, Mast &amp; Substructure · Cranes &amp; Lifting Structures · DROPS Surveys · Difficult-Access Assets</p></div></li><li style="grid-template-columns:1fr;padding:14px 0"><div><h3 style="font-size:15px;font-weight:500;letter-spacing:.02em">Engineering &amp; technical support</h3><p style="font-family:var(--mono);font-size:12.5px;letter-spacing:.03em;color:var(--text-3)">NDT Level III Consultancy · Procedure &amp; Written Practice Development · Inspection Engineering · Technical Review · Project Management · Specialist Technical Personnel · Customized Inspection Solutions</p></div></li>
+        </ul>
+        <div style="margin-top:22px"><p class="label" style="margin-top:8px">Specialist access. Technical expertise. Field execution.</p></div>
+      </div></div></section>
+<section class="contact" aria-labelledby="contact-title">
+  <div class="contact-in">
+    <div class="contact-intro">
+      <p class="label" style="margin-bottom:20px">Contact</p>
+      <h2 id="contact-title">Talk to us about your next inspection.</h2>
+      <p>Enquiries on inspection, integrity and engineering projects are welcome.</p>
+    </div>
+    <ul class="contact-list">
+      <li><a href="https://www.google.com/maps/search/?api=1&amp;query=10%2F16+Moo+4+Ban+Chang+Rayong+21130+Thailand" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M12 22l-7-7V9a7 7 0 0 1 14 0v6z"/><rect x="9.5" y="6.5" width="5" height="5"/></svg>
+        <span class="label">Address</span><span class="val">10/16 Moo 4, Ban Chang Subdistrict,<br>Ban Chang, Rayong 21130, Thailand</span><svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 18L18 6M8 6h10v10"/></svg></a></li>
+      <li><a href="mailto:info@krestindustrial.com">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13"/><path d="M2.5 5.5l9.5 8 9.5-8"/></svg>
+        <span class="label">Email</span><span class="val">info@krestindustrial.com</span><svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 18L18 6M8 6h10v10"/></svg></a></li>
+      <li><a href="https://krestindustrial.com">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></svg>
+        <span class="label">Web</span><span class="val">krestindustrial.com</span><svg class="arr" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 18L18 6M8 6h10v10"/></svg></a></li>
+    </ul>
+  </div>
+</section>
+<footer>
+  <div class="foot">
+    <span class="label">© <span class="yr">2026</span> Krest Industrial Technologies Co., Ltd.</span>
+    <nav aria-label="Footer"><a class="label" href="/company">Company</a><a class="label" href="/ili-services">ILI Services</a></nav>
+    <span class="label">Engineered certainty</span>
+  </div>
+</footer>
+<script>document.querySelectorAll('.yr').forEach(function(e){e.textContent=new Date().getFullYear()})</script>
+</body>
+</html>
