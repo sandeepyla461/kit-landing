@@ -223,6 +223,15 @@ footer .brand-logo{width:67px;height:27px}
 .button.outline-light:hover,.contact-link:hover{background:transparent;color:#fff;--btn-fill:transparent}
 .button.outline-light::after,.contact-link::after{background:transparent}
 .button.outline-light:is(:hover,:focus-visible,:active)::after,.contact-link:is(:hover,:focus-visible,:active)::after{background:#071b30}
+
+/* Outline buttons: ring-only reflection, no fill flash */
+@property --kit-ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+.button.outline-light::before,.contact-link::before{inset:0;width:auto;aspect-ratio:auto;transform:none;animation:metal-spin 3.25s linear infinite;animation-play-state:paused;padding:1px;background:conic-gradient(from var(--kit-ang),#324556 0deg,#778696 30deg,#b6a16a 54deg,#e8ce8a 65deg,#fff8e7 71deg,#c4c7c9 79deg,#8f7542 90deg,#394658 112deg,#263b50 176deg,#7b91a3 220deg,#e8e9e7 238deg,#ffffff 244deg,#c0a15c 255deg,#7e6b45 270deg,#324556 325deg,#324556 360deg);mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;z-index:1;inset:-1px}
+.button.outline-light,.contact-link{overflow:visible}
+.button.outline-light::after,.contact-link::after{display:none}
+.button.outline-light:is(:hover,:focus-visible,:active),.contact-link:is(:hover,:focus-visible,:active){border-color:#364454}
+.button.outline-light:is(:hover,:focus-visible,:active)::before,.contact-link:is(:hover,:focus-visible,:active)::before{animation-play-state:running}
+@keyframes metal-spin{to{--kit-ang:360deg}}
 </style>
 </head>
 <body class="home-page">
