@@ -76,9 +76,9 @@ html{scroll-padding-top:150px}
 @media(max-width:900px){.header nav{gap:16px}.header nav a{font-size:13px}}
 @media(max-width:650px){.header nav{gap:0}.header nav a{font-size:16px}}
 /* Nav underline — animated on hover */
-.header nav a::after{content:"";position:absolute;left:0;bottom:0;height:3px;width:0;background:var(--gold);transition:width .35s cubic-bezier(.33,1,.68,1)}
+.header nav a::after{content:"";position:absolute;left:50%;transform:translateX(-50%);bottom:0;height:3px;width:0;background:var(--gold);transition:width .35s cubic-bezier(.33,1,.68,1)}
 .header nav a:hover::after,.header nav a:focus-visible::after,.header nav .active::after{width:100%}
-@media(max-width:650px){.header nav a::after{left:8px;bottom:5px;height:2px}.header nav a:hover::after,.header nav .active::after{width:30px}}
+@media(max-width:650px){.header nav a::after{left:8px;transform:none;bottom:5px;height:2px}.header nav a:hover::after,.header nav .active::after{width:30px}}
 @media(prefers-reduced-motion:reduce){.header nav a::after{transition:none}}
 </style>
 </head>
