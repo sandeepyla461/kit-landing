@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" role="img" aria-label="Subsea"><g fill="none" stroke="#FFFFFF" stroke-width="2.65" stroke-linecap="round" stroke-linejoin="round">
+<rect x="23" y="19" width="34" height="25" rx="5"/>
+<circle cx="40" cy="31.5" r="6"/>
+<circle cx="14.5" cy="31.5" r="7.5"/><circle cx="65.5" cy="31.5" r="7.5"/>
+<path d="M40 19v-6M35 13h10"/>
+<path d="M32 52l-3 6M40 52v6M48 52l3 6"/>
+<path d="M12 65h56M12 72h56M34 63v11M46 63v11"/>
+</g></svg>
