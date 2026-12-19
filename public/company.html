@@ -51,9 +51,10 @@ nav.main a.mail{color:var(--text-3)}
   background-image:linear-gradient(var(--line-soft) 1px,transparent 1px),linear-gradient(90deg,var(--line-soft) 1px,transparent 1px);
   background-size:48px 48px;background-position:-1px -1px;
   -webkit-mask-image:linear-gradient(100deg,rgba(0,0,0,.25) 0%,#000 60%);mask-image:linear-gradient(100deg,rgba(0,0,0,.25) 0%,#000 60%)}
-.cut{position:absolute;z-index:-1;inset:0;background:var(--slate);opacity:.9;--x:62%;--c:min(360px,36vh);
+.cut{position:absolute;z-index:-1;inset:0;--x:62%;--c:min(360px,36vh);
   clip-path:polygon(var(--x) 0,100% 0,100% 100%,calc(var(--x) - var(--c)) 100%,var(--x) calc(100% - var(--c)))}
-.cut::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,transparent,rgba(38,79,125,.18))}
+.cut img{position:absolute;top:0;right:0;bottom:0;width:calc(100% - var(--x) + var(--c));height:100%;object-fit:cover;object-position:50% 45%;display:block}
+.cut::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,28,59,.55) 0%,rgba(3,28,59,.15) 45%,transparent 70%)}
 .hero-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--g);align-items:end}
 .hero-copy{grid-column:1/8}
 .eyebrow{display:flex;align-items:center;gap:16px;margin-bottom:24px}
@@ -62,9 +63,7 @@ h1{font-weight:200;font-size:clamp(44px,6.4vw,92px);line-height:.98;letter-spaci
 h1 .gold{color:var(--gold);font-weight:300}
 .sub{margin-top:22px;font-family:var(--mono);font-weight:400;font-size:clamp(12px,1.05vw,14px);letter-spacing:.3em;text-transform:uppercase;color:var(--lgrey)}
 .lede{margin-top:26px;max-width:36em;font-size:clamp(17px,1.3vw,20px);line-height:1.6;color:var(--text-2)}
-.hero-side{grid-column:9/13;align-self:end}
-.hero-side img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
-.hero-side .cap{margin-top:12px}
+.hero-side{grid-column:9/13;align-self:end;min-height:clamp(320px,52vh,620px)}
 .actions{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
 .btn{display:inline-flex;align-items:center;gap:14px;height:52px;padding:0 24px;border:1px solid rgba(255,255,255,.55);font-weight:500;font-size:15px;letter-spacing:.02em;transition:background .2s,color .2s,border-color .2s}
 .btn svg{transition:transform .2s}
@@ -160,7 +159,7 @@ footer{background:var(--char);padding:0 var(--m)}
 @media (max-width:1100px){.col-5,.col-6,.col-7,.col-4,.col-8{grid-column:1/-1}.hero-copy{grid-column:1/9}.hero-side{grid-column:9/13}
   .tool-copy{grid-column:1/-1}.specs{grid-column:1/10}.tool-img{grid-column:10/13}}
 @media (max-width:860px){.hero-grid{grid-template-columns:1fr}.hero-copy,.hero-side{grid-column:1}.hero-side{margin-top:36px}
-  .cut{--x:100%;--c:100vw;clip-path:polygon(100% 45%,100% 100%,0 100%,0 calc(45% + 100vw))}
+  .cut{--x:100%;--c:100vw;clip-path:polygon(100% 45%,100% 100%,0 100%,0 calc(45% + 100vw))}.cut::after{background:linear-gradient(180deg,rgba(3,28,59,.6),rgba(3,28,59,.1) 40%,transparent)}.cut img{width:100%;object-position:50% 30%}.hero-side{min-height:48vh}
   .contact-intro,.contact-list{grid-column:1/-1}.contact-list{margin-top:36px}
   .steps{grid-template-columns:repeat(2,1fr)}
   .specs{grid-column:1/-1}.tool-img{grid-column:1/-1;justify-content:flex-start}.tool-img img{max-height:300px}
@@ -185,7 +184,7 @@ footer{background:var(--char);padding:0 var(--m)}
   </nav>
 </header>
 <section class="page-hero">
-  <div class="cut" aria-hidden="true"></div>
+  <div class="cut"><img src="assets/profile/hero-collage.jpg" alt="KIT technicians handling an in-line inspection tool at a pipeline launcher, a cleaning pig run, and field data analysis"></div>
   <div class="hero-grid">
     <div class="hero-copy">
       <p class="eyebrow label">Company profile · 2026</p>
@@ -194,7 +193,7 @@ footer{background:var(--char);padding:0 var(--m)}
       <p class="lede">Krest Industrial Technologies Co., Ltd. (KIT) is a Thailand-based industrial technology company delivering advanced inspection, pipeline solutions and engineering support for critical industrial assets.</p>
       <div class="actions"><a class="btn" href="#capabilities">Our capabilities <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a><a class="btn gold" href="/ili-services">ILI services <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="butt" stroke-linejoin="miter" aria-hidden="true"><path d="M3 12h17M14 6l6 6-6 6"/></svg></a></div>
     </div>
-    <figure class="hero-side"><img src="assets/profile/photo-2.jpg" alt="KIT technicians preparing an in-line inspection tool at a pipeline launcher"><figcaption class="label cap">Ban Chang · Rayong · Thailand</figcaption></figure>
+    <div class="hero-side" aria-hidden="true"></div>
   </div>
 </section>
 
