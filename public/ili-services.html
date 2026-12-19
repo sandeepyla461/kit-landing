@@ -109,6 +109,11 @@ html{scroll-padding-top:150px}
 .button.gold::before{background:conic-gradient(transparent 0deg,transparent 54deg,rgba(255,255,255,.45) 65deg,#fff 71deg,rgba(255,255,255,.45) 79deg,transparent 90deg,transparent 220deg,rgba(255,255,255,.5) 238deg,#fff 244deg,rgba(255,255,255,.5) 252deg,transparent 262deg,transparent 360deg)}
 .button.gold,.button.navy{border:0}
 .button.gold::after{inset:2px}
+
+.button.outline-light,.contact-link{border:1px solid #364454;background:transparent;color:#fff;--btn-fill:transparent}
+.button.outline-light:hover,.contact-link:hover{background:transparent;color:#fff;--btn-fill:transparent}
+.button.outline-light::after,.contact-link::after{background:transparent}
+.button.outline-light:is(:hover,:focus-visible,:active)::after,.contact-link:is(:hover,:focus-visible,:active)::after{background:#071b30}
 </style>
 </head>
 <body class="ili-page">
