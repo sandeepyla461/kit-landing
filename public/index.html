@@ -82,28 +82,6 @@ footer .brand-logo{width:67px;height:27px}
 .home-section-heading .eyebrow,.home-about-copy .eyebrow{font-size:13px;letter-spacing:2px;margin-bottom:16px}
 .home-section-heading h2,.home-about-copy h2,.home-contact h2{font-size:clamp(40px,4.2vw,60px);font-weight:400;letter-spacing:-.055em;line-height:1.07;color:var(--ink);margin:0}
 .home-section-heading>p{font-size:17px;line-height:1.7;color:var(--muted);margin:0 0 3px;max-width:415px}
-.home-services-grid{display:grid;grid-template-columns:1.48fr 1fr 1fr;grid-template-rows:repeat(2,minmax(272px,auto));gap:18px}
-.home-service{display:block;position:relative;overflow:hidden;border:1px solid var(--border);text-decoration:none;transition:border-color .25s,box-shadow .25s}
-.home-service:hover{border-color:#c2a04a;box-shadow:0 8px 24px #071b3010}
-.featured-service{grid-row:span 2;isolation:isolate;background:#10293c;color:#fff;min-height:560px;display:flex;align-items:flex-end}
-.featured-service>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:59% center;z-index:-2;transition:transform .4s}
-.featured-gradient{position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,#071b30 1%,rgba(7,27,48,.98) 19%,rgba(7,27,48,.79) 38%,rgba(7,27,48,.20) 72%,transparent 100%)}
-.featured-copy{padding:38px 32px 35px;width:100%}
-.service-kicker{display:block;color:#efd58b;font-size:13px;font-weight:700;letter-spacing:1.7px;margin-bottom:14px}
-.featured-copy h3{font-size:clamp(29px,3vw,44px);font-weight:400;letter-spacing:-.045em;line-height:1.10;margin:0 0 14px}
-.featured-copy p{font-size:16px;line-height:1.6;color:#d4e0eb;margin:0 0 18px}
-.method-tags{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:25px}
-.method-tags span{font-size:11px;font-weight:700;letter-spacing:.5px;padding:7px 8px;border:1px solid #c2cdd759;color:#e5ebef}
-.feature-link{display:inline-block;border-bottom:2px solid var(--gold);padding-bottom:6px;font-size:16px;font-weight:700;color:#fff}
-.service-corner{position:absolute;top:0;right:0;border-top:65px solid var(--gold);border-left:65px solid transparent;pointer-events:none}
-.compact-service{background:#f4f6f7;display:flex;flex-direction:column}
-.compact-image{height:163px;overflow:hidden;flex-shrink:0}
-.compact-image img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
-.home-service:hover img{transform:scale(1.035)}
-.compact-copy{padding:21px 22px 22px;flex:1;display:flex;flex-direction:column}
-.compact-copy h3{font-size:21px;line-height:1.2;letter-spacing:-.025em;margin:0 0 9px;color:var(--ink)}
-.compact-copy p{font-size:15px;line-height:1.5;color:var(--muted);margin:0 0 14px}
-.card-link{color:#1c354b;font-weight:700;font-size:14px;display:inline-flex;align-self:flex-start;margin-top:auto;border-bottom:1px solid var(--gold);padding-bottom:4px}
 .home-about{background:var(--paper);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:82px 0}
 .home-about-inner{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:66px}
 .about-visual{position:relative;min-height:423px;height:100%;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 87%,91% 100%,0 100%)}
@@ -146,9 +124,9 @@ footer .brand-logo{width:67px;height:27px}
 .footer-bottom p{margin:0}
 @media(max-width:1050px){
  .home-hero{min-height:640px}.home-hero-copy{width:78%}
- .home-services-grid{grid-template-columns:1.25fr 1fr 1fr;gap:13px}
- .compact-copy{padding:18px 14px}.compact-copy h3{font-size:19px}.compact-image{height:140px}
- .featured-copy{padding:30px 23px}.home-about-inner{gap:35px}
+ 
+ 
+ .home-about-inner{gap:35px}
  .home-value-grid article{padding:22px 15px}.home-value-grid h3{font-size:18px}
 }
 @media(max-width:800px){
@@ -158,8 +136,8 @@ footer .brand-logo{width:67px;height:27px}
  .scope-grid{grid-template-columns:repeat(3,1fr)}.scope-intro{grid-column:span 3;min-height:70px;padding:17px 0;border-bottom:1px solid rgba(255,255,255,.15)}
  .scope-intro strong{font-size:17px}.scope-item{padding:17px 10px 17px 62px;min-height:95px}.scope-icon{left:8px;width:42px;height:42px}.scope-item strong{font-size:16px}.scope-item>span:last-child{font-size:13px}.scope-item:nth-child(2){border-left:0;padding-left:52px}.scope-item:nth-child(2) .scope-icon{left:0}
  .home-services,.home-principles{padding:65px 0}.home-section-heading{grid-template-columns:1fr;gap:18px;margin-bottom:26px}.home-section-heading>p{max-width:600px}
- .home-services-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:15px}.featured-service{grid-column:span 2;grid-row:auto;min-height:510px}.featured-service>img{object-position:50% center}
- .compact-image{height:175px}.compact-copy{padding:20px}.home-about{padding:55px 0}.home-about-inner{grid-template-columns:1fr;gap:32px}.about-visual{min-height:370px}
+ 
+ .home-about{padding:55px 0}.home-about-inner{grid-template-columns:1fr;gap:32px}.about-visual{min-height:370px}
  .home-value-grid{grid-template-columns:repeat(3,1fr)}.home-value-grid article:nth-child(4){border-left:0;padding-left:0}.home-value-grid article:nth-child(n+4){border-top:1px solid var(--border)}
  .home-contact-inner{grid-template-columns:1fr;gap:35px;padding:58px 0}.footer-main{flex-wrap:wrap}.footer-tagline{display:none}
 }
@@ -173,13 +151,12 @@ footer .brand-logo{width:67px;height:27px}
  .hero-location{font-size:10px;letter-spacing:1.2px;bottom:18px;left:0;right:auto}
  .scope-grid{grid-template-columns:1fr 1fr 1fr}.scope-item{padding-right:5px;padding-left:44px}.scope-icon{width:34px;height:34px;left:4px}.scope-item:nth-child(2){padding-left:38px}.scope-item strong{font-size:14px}.scope-item>span:last-child{font-size:12px;line-height:1.3}
  .home-section-heading h2,.home-about-copy h2,.home-contact h2{font-size:38px;letter-spacing:-.045em}.home-section-heading>p{font-size:16px}
- .home-services-grid{gap:11px}.featured-service{min-height:465px}.featured-copy{padding:24px 20px}.featured-copy h3{font-size:34px}.featured-copy p{font-size:15px}.method-tags span{font-size:10px;padding:6px}.service-corner{border-top-width:48px;border-left-width:48px}
- .compact-image{height:117px}.compact-copy{padding:14px 11px}.compact-copy h3{font-size:18px}.compact-copy p{font-size:14px}.card-link{font-size:13px}
+ 
+ 
  .about-visual{min-height:260px}.home-about-copy p.about-lead{font-size:18px}.about-photo-label{font-size:10px}
  .home-value-grid{grid-template-columns:repeat(2,1fr)}.home-value-grid article{padding:22px 13px 25px}.home-value-grid article:nth-child(odd){padding-left:0;border-left:0}.home-value-grid article:nth-child(even){border-left:1px solid var(--border);padding-left:13px}.home-value-grid article:nth-child(n+3){border-top:1px solid var(--border)}.home-value-grid img{width:64px;height:64px;margin-bottom:12px}.home-value-grid h3{font-size:18px}.home-value-grid p{font-size:15px}
  .footer-main{align-items:flex-start;gap:18px}.footer-main nav{justify-content:flex-start;gap:16px}.footer-bottom{align-items:flex-start;gap:12px;font-size:12px}
 }
-@media(prefers-reduced-motion:reduce){.home-service img{transition:none}}
 
 .home-grid,.home-contact-grid{display:none}
 /* Nav underline — animated on hover */
@@ -188,6 +165,43 @@ footer .brand-logo{width:67px;height:27px}
 .header nav a:hover::after,.header nav a:focus-visible::after,.header nav a.active::after{width:100%}
 @media(max-width:650px){.header nav a::after,.header nav a.active::after{left:8px;right:auto;transform:none;bottom:5px;height:2px}.header nav a:hover::after,.header nav a.active::after{width:30px}}
 @media(prefers-reduced-motion:reduce){.header nav a::after{transition:none}}
+
+/* Capability cards (hover reveal) */
+.cap-grid{display:grid;gap:16px;grid-template-columns:1.46fr 1fr 1fr;grid-template-rows:repeat(2,minmax(305px,22vw))}
+.cap-card{display:block;position:relative;overflow:hidden;isolation:isolate;background:var(--navy);color:#fff;text-decoration:none;border-radius:2px;outline-offset:4px;min-width:0}
+.cap-card.featured{grid-row:span 2}
+.cap-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--photo-position,50% 50%);transform:scale(1.005);transition:transform 780ms cubic-bezier(.22,.7,.2,1),filter 550ms;z-index:-3}
+.cap-card .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,20,33,.06),rgba(8,20,33,0) 28%,rgba(9,27,48,.52) 56%,rgba(9,27,48,.97) 100%);z-index:-2}
+.cap-card.featured .shade{background:linear-gradient(180deg,rgba(8,20,33,.03) 15%,rgba(9,27,48,.14) 42%,rgba(9,27,48,.84) 72%,#091b30 100%)}
+.cap-card .card-copy{min-height:145px;position:absolute;isolation:isolate;left:0;right:0;bottom:0;padding:26px 25px 24px;display:grid;align-content:end;gap:10px;color:#fff}
+.cap-card .card-copy::before{content:"";position:absolute;inset:-18px 0 0;background:var(--navy);clip-path:polygon(0 0,calc(100% - 40px) 0,100% 40px,100% 100%,0 100%);transform:translateY(104%);transition:transform .52s cubic-bezier(.22,.76,.22,1);z-index:-1}
+.cap-card .card-copy::after{content:"";position:absolute;left:25px;top:-19px;height:2px;width:36px;background:var(--gold);transform-origin:left;transform:scaleX(0);transition:transform .38s .19s cubic-bezier(.22,.76,.22,1)}
+.cap-card .card-copy h3{margin:0;font-weight:500;letter-spacing:-.035em;font-size:clamp(21px,1.75vw,32px);line-height:1.15;color:#fff}
+.cap-card .card-copy p{margin:0;color:#d5e0e8;font-size:clamp(14px,1.15vw,19px);line-height:1.48;max-width:95%}
+.cap-card.featured .card-copy{padding:34px 35px 32px;gap:16px;min-height:280px}
+.cap-card.featured .card-copy h3{font-size:clamp(34px,3vw,56px);line-height:1.07;font-weight:400}
+.cap-card.featured .card-copy::after{left:35px}
+.cap-card.featured .card-copy p{max-width:490px}
+.cap-card .kicker{color:#f0cb75;font-size:11px;font-weight:600;letter-spacing:1.5px}
+.cap-card .tags{display:flex;flex-wrap:wrap;gap:12px;color:#d9e3ed;font-size:10px;font-weight:600;letter-spacing:.4px}
+.cap-card .tags span+span:before{content:"";display:inline-block;width:3px;height:3px;border-radius:50%;background:#d3ac54;vertical-align:middle;margin:0 11px 2px 0}
+.cap-card .arrow{position:absolute;top:18px;right:18px;border:1px solid rgba(255,255,255,.8);width:43px;height:43px;border-radius:50%;display:grid;place-items:center;background:#091b3061;backdrop-filter:blur(6px);transition:background .34s,color .34s,border-color .34s,transform .34s;z-index:3}
+.cap-card .arrow-shaft{display:block;position:relative;width:15px;height:15px;transform:rotate(-45deg);transition:translate .32s ease}
+.cap-card .arrow-shaft:before{content:"";position:absolute;left:0;top:7px;width:15px;height:1.6px;background:currentColor}
+.cap-card .arrow-shaft:after{content:"";position:absolute;right:0;top:2px;width:9px;height:9px;border-top:1.6px solid currentColor;border-right:1.6px solid currentColor;transform:rotate(45deg)}
+.cap-card.featured .arrow{width:49px;height:49px;top:22px;right:22px}
+.cap-card .scan-detail{position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .28s;background:linear-gradient(0deg,transparent 48%,rgba(215,173,65,.15) 49%,rgba(215,173,65,0) 57%);mask-image:linear-gradient(180deg,#000 0%,transparent 95%);-webkit-mask-image:linear-gradient(180deg,#000 0%,transparent 95%)}
+.cap-card:focus-visible{outline:2px solid #b98c27}
+.cap-card:hover img,.cap-card:focus-visible img{transform:scale(1.055);filter:brightness(.89)}
+.cap-card:hover .card-copy::before,.cap-card:focus-visible .card-copy::before{transform:translateY(0)}
+.cap-card:hover .card-copy::after,.cap-card:focus-visible .card-copy::after{transform:scaleX(1)}
+.cap-card:hover .arrow,.cap-card:focus-visible .arrow{background:var(--gold);color:#091b30;border-color:var(--gold);transform:scale(1.04)}
+.cap-card:hover .arrow-shaft,.cap-card:focus-visible .arrow-shaft{translate:2px -2px}
+.cap-card:hover .scan-detail,.cap-card:focus-visible .scan-detail{opacity:1}
+@media(min-width:1550px){.cap-grid{gap:21px;grid-template-rows:repeat(2,348px)}.cap-card .card-copy{padding:27px 28px}.cap-card.featured .card-copy{padding:38px 38px 35px}}
+@media(max-width:1050px){.cap-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:13px}.cap-card.featured{grid-column:1/-1;min-height:410px}.cap-card:not(.featured){min-height:320px}.cap-card .card-copy h3{font-size:25px}}
+@media(max-width:600px){.cap-grid{display:block}.cap-card{margin-bottom:12px}.cap-card.featured{min-height:440px}.cap-card:not(.featured){min-height:286px}.cap-card .card-copy{padding:21px}.cap-card.featured .card-copy{padding:24px}.cap-card.featured .card-copy h3{font-size:35px}.cap-card .card-copy h3{font-size:24px}.cap-card .card-copy p{font-size:15px}.cap-card .arrow{width:37px;height:37px;top:13px;right:13px}.cap-card.featured .arrow{width:41px;height:41px;top:15px;right:15px}.cap-card .card-copy::after{left:21px}}
+@media(prefers-reduced-motion:reduce){.cap-card *,.cap-card *::before,.cap-card *::after{transition:none!important}}
 </style>
 </head>
 <body class="home-page">
@@ -237,34 +251,36 @@ footer .brand-logo{width:67px;height:27px}
         <div><p class="eyebrow"><span></span> OUR CAPABILITIES</p><h2>Expertise for every<br>stage of asset integrity.</h2></div>
         <p>Five specialist disciplines working together to help asset owners understand condition, reduce uncertainty and plan the next step.</p>
       </div>
-      <div class="home-services-grid">
-        <a class="home-service featured-service" href="/ili-services">
+      <div class="cap-grid">
+        <a class="cap-card featured" href="/ili-services" aria-label="Intelligent Pigging &In-line Inspection: From pipeline preparation and intelligent inspection to data assessment and field verification." style="--photo-position:58% 50%">
           <img src="/assets/home/featured-ili.webp" alt="Illustrative field team handling an inline pipeline inspection tool" loading="lazy">
-          <div class="featured-gradient"></div>
-          <div class="featured-copy">
-            <span class="service-kicker">PIPELINE INTEGRITY</span>
-            <h3>Intelligent Pigging<br>&amp; In-line Inspection</h3>
-            <p>From pipeline preparation and intelligent inspection to data assessment and field verification.</p>
-            <div class="method-tags"><span>MFL / TFI</span><span>UT</span><span>CALIPER</span><span>XYZ MAPPING</span></div>
-            <span class="feature-link">Explore ILI services</span>
-          </div>
-          <div class="service-corner" aria-hidden="true"></div>
+          <div class="shade" aria-hidden="true"></div><div class="scan-detail" aria-hidden="true"></div>
+          <span class="arrow" aria-hidden="true"><span class="arrow-shaft"></span></span>
+          <div class="card-copy"><span class="kicker">PIPELINE INTEGRITY</span><h3>Intelligent Pigging &amp;<br>In-line Inspection</h3><p>From pipeline preparation and intelligent inspection to data assessment and field verification.</p><div class="tags"><span>MFL / TFI</span><span>UT</span><span>CALIPER</span><span>XYZ MAPPING</span></div></div>
         </a>
-        <a class="home-service compact-service" href="/company#capabilities">
-          <div class="compact-image"><img src="/assets/home/card-ndt.webp" alt="Illustrative technician conducting ultrasonic inspection on a pipe" loading="lazy"></div>
-          <div class="compact-copy"><h3>Inspection &amp; NDT</h3><p>Advanced testing and screening for challenging assets.</p><span class="card-link">View capability</span></div>
+        <a class="cap-card" href="/company?capability=1#capabilities" aria-label="Inspection & NDT: Advanced testing and screening for challenging assets." style="--photo-position:50% 48%">
+          <img src="/assets/home/card-ndt.webp" alt="Illustrative technician conducting ultrasonic inspection on a pipe" loading="lazy">
+          <div class="shade" aria-hidden="true"></div><div class="scan-detail" aria-hidden="true"></div>
+          <span class="arrow" aria-hidden="true"><span class="arrow-shaft"></span></span>
+          <div class="card-copy"><h3>Inspection &amp; NDT</h3><p>Advanced testing and screening for challenging assets.</p></div>
         </a>
-        <a class="home-service compact-service" href="/company#capabilities">
-          <div class="compact-image"><img src="/assets/home/card-integrity.webp" alt="Illustrative engineers reviewing asset condition data" loading="lazy"></div>
-          <div class="compact-copy"><h3>Integrity Management</h3><p>Turn inspection findings into engineering decisions.</p><span class="card-link">View capability</span></div>
+        <a class="cap-card" href="/company?capability=2#capabilities" aria-label="Integrity Management: Turn inspection findings into engineering decisions." style="--photo-position:50% 43%">
+          <img src="/assets/home/card-integrity.webp" alt="Illustrative engineers reviewing asset condition data" loading="lazy">
+          <div class="shade" aria-hidden="true"></div><div class="scan-detail" aria-hidden="true"></div>
+          <span class="arrow" aria-hidden="true"><span class="arrow-shaft"></span></span>
+          <div class="card-copy"><h3>Integrity Management</h3><p>Turn inspection findings into engineering decisions.</p></div>
         </a>
-        <a class="home-service compact-service" href="/company#capabilities">
-          <div class="compact-image"><img src="/assets/home/card-drone.webp" alt="Illustrative industrial drone inspecting process equipment" loading="lazy"></div>
-          <div class="compact-copy"><h3>UAV &amp; Robotics</h3><p>Digital inspection for complex and difficult environments.</p><span class="card-link">View capability</span></div>
+        <a class="cap-card" href="/company?capability=3#capabilities" aria-label="UAV & Robotics: Digital inspection for complex and difficult environments." style="--photo-position:50% 46%">
+          <img src="/assets/home/card-drone.webp" alt="Illustrative industrial drone inspecting process equipment" loading="lazy">
+          <div class="shade" aria-hidden="true"></div><div class="scan-detail" aria-hidden="true"></div>
+          <span class="arrow" aria-hidden="true"><span class="arrow-shaft"></span></span>
+          <div class="card-copy"><h3>UAV &amp; Robotics</h3><p>Digital inspection for complex and difficult environments.</p></div>
         </a>
-        <a class="home-service compact-service" href="/company#capabilities">
-          <div class="compact-image"><img src="/assets/home/card-rope.webp" alt="Illustrative rope access specialists inspecting a storage tank" loading="lazy"></div>
-          <div class="compact-copy"><h3>Engineering Support</h3><p>Specialist field access, technical and project support.</p><span class="card-link">View capability</span></div>
+        <a class="cap-card" href="/company?capability=4#capabilities" aria-label="Engineering Support: Specialist field access, technical and project support." style="--photo-position:50% 42%">
+          <img src="/assets/home/card-rope.webp" alt="Illustrative rope access specialists inspecting a storage tank" loading="lazy">
+          <div class="shade" aria-hidden="true"></div><div class="scan-detail" aria-hidden="true"></div>
+          <span class="arrow" aria-hidden="true"><span class="arrow-shaft"></span></span>
+          <div class="card-copy"><h3>Engineering Support</h3><p>Specialist field access, technical and project support.</p></div>
         </a>
       </div>
     </div>
