@@ -53,7 +53,7 @@ nav.main a.mail{color:var(--text-3)}
   -webkit-mask-image:linear-gradient(100deg,rgba(0,0,0,.25) 0%,#000 60%);mask-image:linear-gradient(100deg,rgba(0,0,0,.25) 0%,#000 60%)}
 .cut{position:absolute;z-index:-1;inset:0;--x:62%;--c:min(360px,36vh);
   clip-path:polygon(var(--x) 0,100% 0,100% 100%,calc(var(--x) - var(--c)) 100%,var(--x) calc(100% - var(--c)))}
-.cut img{position:absolute;top:0;right:0;bottom:0;width:calc(100% - var(--x) + var(--c));height:100%;object-fit:cover;object-position:50% 45%;display:block}
+.cut img{position:absolute;top:0;right:0;bottom:0;width:calc(100% - var(--x) + var(--c));height:100%;object-fit:cover;object-position:50% 50%;display:block}
 .cut::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(3,28,59,.55) 0%,rgba(3,28,59,.15) 45%,transparent 70%)}
 .hero-grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--g);align-items:end}
 .hero-copy{grid-column:1/8}
@@ -63,7 +63,7 @@ h1{font-weight:200;font-size:clamp(44px,6.4vw,92px);line-height:.98;letter-spaci
 h1 .gold{color:var(--gold);font-weight:300}
 .sub{margin-top:22px;font-family:var(--mono);font-weight:400;font-size:clamp(12px,1.05vw,14px);letter-spacing:.3em;text-transform:uppercase;color:var(--lgrey)}
 .lede{margin-top:26px;max-width:36em;font-size:clamp(17px,1.3vw,20px);line-height:1.6;color:var(--text-2)}
-.hero-side{grid-column:9/13;align-self:end;min-height:clamp(320px,52vh,620px)}
+.hero-side{grid-column:9/13;align-self:end;min-height:clamp(300px,46vh,560px)}
 .actions{margin-top:36px;display:flex;flex-wrap:wrap;align-items:center;gap:14px 28px}
 .btn{display:inline-flex;align-items:center;gap:14px;height:52px;padding:0 24px;border:1px solid rgba(255,255,255,.55);font-weight:500;font-size:15px;letter-spacing:.02em;transition:background .2s,color .2s,border-color .2s}
 .btn svg{transition:transform .2s}
