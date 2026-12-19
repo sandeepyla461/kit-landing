@@ -193,6 +193,22 @@ footer{background:#061222;color:#a0b0c0}
 .hero:before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(90deg,#071b30 0%,#071b30 23%,rgba(7,27,48,.97) 31%,rgba(7,27,48,.80) 45%,rgba(7,27,48,.18) 70%,rgba(7,27,48,.01) 100%),linear-gradient(0deg,rgba(7,21,38,.8),transparent 32%)}
 @media(max-width:900px){.hero-image{inset:0!important}.hero-image img{object-position:67% center}.hero:before{background:linear-gradient(90deg,rgba(7,27,48,.98) 0%,rgba(7,27,48,.83) 43%,rgba(7,27,48,.38) 100%),linear-gradient(0deg,rgba(7,21,38,.5),transparent 45%)}}
 @media(max-width:650px){.hero-image{inset:0!important;height:auto!important}.hero-image img{object-position:72% center}.hero:before{background:linear-gradient(90deg,rgba(7,27,48,.97),rgba(7,27,48,.72) 60%,rgba(7,27,48,.46)),linear-gradient(0deg,rgba(7,21,38,.55),transparent 50%)}}
+
+/* Metallic reflection hover for buttons */
+.button,.contact-link{position:relative;isolation:isolate;overflow:hidden;border:1px solid transparent;--btn-fill:transparent}
+.button.gold{--btn-fill:var(--gold)}.button.navy{--btn-fill:var(--navy)}.button.outline-light{--btn-fill:#071b30;border-color:rgba(255,255,255,.65)}.contact-link{--btn-fill:var(--navy)}
+.button.gold:hover{--btn-fill:#f0c458;background:#f0c458}.button.navy:hover{--btn-fill:#173c5c}.button.outline-light:hover{--btn-fill:#071b30;color:#fff;background:#071b30}.contact-link:hover{--btn-fill:var(--navy);color:#fff;background:var(--navy)}
+.button::before,.contact-link::before{content:"";position:absolute;inset:50% auto auto 50%;width:160%;aspect-ratio:1;transform:translate(-50%,-50%) rotate(0deg);background:conic-gradient(#324556 0deg,#778696 30deg,#b6a16a 54deg,#e8ce8a 65deg,#fff8e7 71deg,#c4c7c9 79deg,#8f7542 90deg,#394658 112deg,#263b50 176deg,#7b91a3 220deg,#e8e9e7 238deg,#ffffff 244deg,#c0a15c 255deg,#7e6b45 270deg,#324556 325deg,#324556 360deg);opacity:0;transition:opacity 190ms ease;z-index:-2;animation:metal-reflection 3.25s linear infinite;animation-play-state:paused;pointer-events:none}
+.button::after,.contact-link::after{content:"";position:absolute;inset:1px;background:var(--btn-fill);z-index:-1;pointer-events:none;transition:background .2s}
+.button:is(:hover,:focus-visible,:active),.contact-link:is(:hover,:focus-visible,:active){border-color:transparent}
+.button:is(:hover,:focus-visible,:active)::before,.contact-link:is(:hover,:focus-visible,:active)::before{opacity:1;animation-play-state:running}
+.button:focus-visible,.contact-link:focus-visible{outline:2px solid #f4d790;outline-offset:5px}
+@keyframes metal-reflection{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.button::before,.contact-link::before{animation:none;transition:none}}
+
+.outline-light{border:1px solid rgba(255,255,255,.65);color:white;background:#071b3033;margin-left:14px;--btn-fill:#071b30}
+.outline-light:hover{--btn-fill:#071b30;color:#fff;background:#071b30}
+@media(max-width:650px){.outline-light{margin-left:10px}}
 </style>
 </head>
 <body>
@@ -217,7 +233,7 @@ footer{background:#061222;color:#a0b0c0}
       <h1>Engineered<br><em>certainty.</em></h1>
       <p class="hero-summary">Advanced inspection, pipeline integrity and engineering expertise for the assets that keep industry moving.</p>
       <a class="button gold" href="#capabilities">Explore our capabilities</a>
-      <a class="hero-contact" href="#contact">Talk to our team</a>
+      <a class="button outline-light" href="#contact">Talk to our team</a>
     </div>
     <div class="hero-caption"><span>BASED IN RAYONG, THAILAND</span><span class="line"></span><span>ONSHORE · OFFSHORE · SUBSEA</span></div>
   </div>

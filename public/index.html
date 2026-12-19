@@ -202,6 +202,18 @@ footer .brand-logo{width:67px;height:27px}
 @media(max-width:1050px){.cap-grid{grid-template-columns:1fr 1fr;grid-template-rows:auto;gap:13px}.cap-card.featured{grid-column:1/-1;min-height:410px}.cap-card:not(.featured){min-height:320px}.cap-card .card-copy h3{font-size:25px}}
 @media(max-width:600px){.cap-grid{display:block}.cap-card{margin-bottom:12px}.cap-card.featured{min-height:440px}.cap-card:not(.featured){min-height:286px}.cap-card .card-copy{padding:21px}.cap-card.featured .card-copy{padding:24px}.cap-card.featured .card-copy h3{font-size:35px}.cap-card .card-copy h3{font-size:24px}.cap-card .card-copy p{font-size:15px}.cap-card .arrow{width:37px;height:37px;top:13px;right:13px}.cap-card.featured .arrow{width:41px;height:41px;top:15px;right:15px}.cap-card .card-copy::after{left:21px}}
 @media(prefers-reduced-motion:reduce){.cap-card *,.cap-card *::before,.cap-card *::after{transition:none!important}}
+
+/* Metallic reflection hover for buttons */
+.button,.contact-link{position:relative;isolation:isolate;overflow:hidden;border:1px solid transparent;--btn-fill:transparent}
+.button.gold{--btn-fill:var(--gold)}.button.navy{--btn-fill:var(--navy)}.button.outline-light{--btn-fill:#071b30;border-color:rgba(255,255,255,.65)}.contact-link{--btn-fill:var(--navy)}
+.button.gold:hover{--btn-fill:#f0c458;background:#f0c458}.button.navy:hover{--btn-fill:#173c5c}.button.outline-light:hover{--btn-fill:#071b30;color:#fff;background:#071b30}.contact-link:hover{--btn-fill:var(--navy);color:#fff;background:var(--navy)}
+.button::before,.contact-link::before{content:"";position:absolute;inset:50% auto auto 50%;width:160%;aspect-ratio:1;transform:translate(-50%,-50%) rotate(0deg);background:conic-gradient(#324556 0deg,#778696 30deg,#b6a16a 54deg,#e8ce8a 65deg,#fff8e7 71deg,#c4c7c9 79deg,#8f7542 90deg,#394658 112deg,#263b50 176deg,#7b91a3 220deg,#e8e9e7 238deg,#ffffff 244deg,#c0a15c 255deg,#7e6b45 270deg,#324556 325deg,#324556 360deg);opacity:0;transition:opacity 190ms ease;z-index:-2;animation:metal-reflection 3.25s linear infinite;animation-play-state:paused;pointer-events:none}
+.button::after,.contact-link::after{content:"";position:absolute;inset:1px;background:var(--btn-fill);z-index:-1;pointer-events:none;transition:background .2s}
+.button:is(:hover,:focus-visible,:active),.contact-link:is(:hover,:focus-visible,:active){border-color:transparent}
+.button:is(:hover,:focus-visible,:active)::before,.contact-link:is(:hover,:focus-visible,:active)::before{opacity:1;animation-play-state:running}
+.button:focus-visible,.contact-link:focus-visible{outline:2px solid #f4d790;outline-offset:5px}
+@keyframes metal-reflection{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.button::before,.contact-link::before{animation:none;transition:none}}
 </style>
 </head>
 <body class="home-page">
