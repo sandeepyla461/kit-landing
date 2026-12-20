@@ -227,6 +227,21 @@ footer{background:#061222;color:#a0b0c0}
 .button.outline-light:is(:hover,:focus-visible,:active),.contact-link:is(:hover,:focus-visible,:active){border-color:#364454}
 .button.outline-light:is(:hover,:focus-visible,:active)::before,.contact-link:is(:hover,:focus-visible,:active)::before{animation-play-state:running}
 @keyframes metal-spin{to{--kit-ang:360deg}}
+
+/* Capabilities hover dropdown */
+.header nav .has-menu{position:relative;display:flex;align-items:stretch;align-self:stretch}
+.header nav .has-menu>a{gap:7px}
+.header nav .has-menu>a .chev{width:10px;height:10px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-2px) rotate(45deg);transition:transform .25s;flex-shrink:0}
+.header nav .has-menu:is(:hover,:focus-within)>a .chev{transform:translateY(1px) rotate(225deg)}
+.header nav .nav-menu{position:absolute;top:100%;left:50%;transform:translate(-50%,8px);min-width:262px;background:#0b1e33;border:1px solid #2a3c50;border-top:2px solid var(--gold);padding:8px 0;box-shadow:0 18px 40px rgba(3,12,24,.45);opacity:0;visibility:hidden;transition:opacity .22s ease,transform .22s ease,visibility 0s linear .22s;z-index:20;display:block}
+.header nav .has-menu:is(:hover,:focus-within) .nav-menu{opacity:1;visibility:visible;transform:translate(-50%,0);transition:opacity .22s ease,transform .22s ease,visibility 0s}
+.header nav .nav-menu a{display:flex;align-items:center;gap:12px;padding:12px 22px;font-size:14px;font-weight:500;color:#d9e0e6;white-space:nowrap;position:static}
+.header nav .nav-menu a::before{content:"";width:0;height:1.5px;background:var(--gold);transition:width .25s;flex-shrink:0}
+.header nav .nav-menu a:hover,.header nav .nav-menu a:focus-visible{color:#fff;background:#122a44}
+.header nav .nav-menu a:hover::before,.header nav .nav-menu a:focus-visible::before{width:16px}
+.header nav .nav-menu a::after{display:none}
+@media(max-width:650px){.header nav .has-menu{flex-direction:column;align-items:stretch}.header nav .has-menu>a .chev{display:none}.header nav .nav-menu{position:static;transform:none;opacity:1;visibility:visible;min-width:0;background:transparent;border:0;box-shadow:none;padding:0 0 6px 14px}.header nav .nav-menu a{padding:10px 8px;font-size:14px;color:#b9c7d3}}
+@media(prefers-reduced-motion:reduce){.header nav .nav-menu,.header nav .has-menu>a .chev,.header nav .nav-menu a::before{transition:none}}
 </style>
 </head>
 <body>
@@ -236,7 +251,7 @@ footer{background:#061222;color:#a0b0c0}
     <a class="brand" href="/" aria-label="Krest Industrial Technologies home"><img src="/assets/KIT_wordmark_dark.svg" width="145" height="59" alt="KIT — Krest Industrial Technologies"></a>
     <button class="nav-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Open navigation"><span></span><span></span></button>
     <nav id="navigation" aria-label="Main navigation">
-      <a href="/">Home</a><a class="active" href="#company" aria-current="page">Company</a><a href="#capabilities">Capabilities</a><a href="/ili-services">ILI Services</a>
+      <a href="/">Home</a><a class="active" href="#company" aria-current="page">Company</a><div class="has-menu"><a href="#capabilities">Capabilities<span class="chev" aria-hidden="true"></span></a><div class="nav-menu" role="menu" aria-label="Capabilities"><a role="menuitem" href="/ili-services">Pipeline Integrity &amp; ILI</a><a role="menuitem" href="/company?capability=1#capabilities">Advanced NDT</a><a role="menuitem" href="/company?capability=2#capabilities">Asset Integrity Management</a><a role="menuitem" href="/company?capability=3#capabilities">UAV, Robotics &amp; Digital</a><a role="menuitem" href="/company?capability=4#capabilities">Rope Access &amp; Engineering</a></div></div><a href="/ili-services">ILI Services</a>
     </nav>
     <a class="contact-link" href="/contact">Get in touch</a>
   </div>
